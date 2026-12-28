@@ -1,24 +1,14 @@
 <div align="center">
-  <img src="assets/easyroute-avatar.png" alt="EasyRoute" width="88">
-  <h1>EasyRoute</h1>
-  <p><strong>Один API-ключ. Модели разных поставщиков.</strong></p>
-  <p>AI API-шлюз для разработчиков, продуктовых команд и автоматизации.</p>
-  <p><a href="https://easyroute.space/go/github">Начать работу</a> · <a href="https://easyroute.space/en/docs">Документация</a> · <a href="README.md">English</a></p>
+  <a href="https://easyroute.space/go/github"><img src="assets/banner-ru.png" alt="EasyRoute — Один ключ — 50 моделей"></a>
+  <p><strong>AI API-шлюз для разработчиков, продуктов и автоматизации.</strong></p>
+  <p><a href="https://easyroute.space/go/github"><strong>Начать работу →</strong></a> · <a href="https://easyroute.space/en/docs">Документация</a> · <a href="https://easyroute.space/en/models">Модели</a> · <a href="README.md">English</a></p>
 </div>
 
-EasyRoute предоставляет доступ к моделям нескольких поставщиков через единый API. Используйте привычный OpenAI- или Anthropic-совместимый клиент: укажите адрес шлюза, ключ и нужную модель. Стандартный API оплачивается по фактическому использованию из пополненного баланса.
-
-<a href="https://easyroute.space/en"><img src="assets/home.jpg" alt="Публичная англоязычная главная страница EasyRoute"></a>
+EasyRoute объединяет модели разных поставщиков в одном API с единым балансом. Используйте привычный OpenAI- или Anthropic-совместимый клиент: настройте адрес шлюза и выберите модель.
 
 ## Быстрый старт
 
-Установите официальный SDK OpenAI:
-
-```bash
-pip install openai
-```
-
-Сохраните собственный ключ EasyRoute в переменной окружения, не в репозитории.
+**Python** — официальный SDK OpenAI (`pip install openai`):
 
 ```python
 import os
@@ -31,33 +21,55 @@ client = OpenAI(
 
 response = client.chat.completions.create(
     model="deepseek-v4.1-flash",
-    messages=[{"role": "user", "content": "Объясни код HTTP 429 одним предложением."}],
+    messages=[{"role": "user", "content": "Объясни HTTP 429 одним предложением."}],
     max_completion_tokens=128,
 )
 print(response.choices[0].message.content)
 ```
 
-Для выполнения примера нужны аккаунт и ключ. Генерация тарифицируется. Актуальные идентификаторы моделей приведены в [каталоге](https://easyroute.space/en/models).
+<details>
+<summary><strong>Пример cURL</strong></summary>
 
-## Возможности шлюза
+```bash
+curl https://api.easyroute.space/v1/chat/completions \
+  -H "Authorization: Bearer $EASYROUTE_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "deepseek-v4.1-flash",
+    "messages": [{"role":"user","content":"Explain HTTP 429."}],
+    "max_completion_tokens": 128
+  }'
+```
 
-- OpenAI-совместимый API чата и документированная совместимость с Anthropic SDK.
-- Потоковые ответы, вызовы инструментов и структурированный вывод для моделей, поддерживающих эти возможности.
-- Модели семейств Claude, GPT, Gemini, DeepSeek, Grok, GLM, Qwen и других.
-- Публичные тарифы, учёт запросов и токенов, настройки маршрутизации и тайм-аутов.
+</details>
 
-Если важно, какая именно модель ответила, ознакомьтесь с [правилами маршрутизации](https://easyroute.space/en/docs/models). Без ограничений маршрута ответ может вернуть альтернативная модель; проверяйте идентификатор в ответе и журнал запросов.
+Используйте собственный ограниченный API-ключ. Генерация тарифицируется, см. [актуальные цены API](https://easyroute.space/en/pricing). Не сохраняйте настоящий ключ в репозитории.
 
-## Полезные ссылки
+## Что можно создавать
 
-| Ресурс | Ссылка |
+| Сценарий | Применение |
 | --- | --- |
-| Документация API | [Быстрый старт и справочник](https://easyroute.space/en/docs) |
-| Модели | [Идентификаторы и возможности](https://easyroute.space/en/models) |
-| Стандартный API | [Актуальные тарифы](https://easyroute.space/en/pricing) |
-| Доступ к API | [Начать работу](https://easyroute.space/go/github) |
-| Приложение Telegram | [Открыть EasyRoute](https://t.me/easyroute24Bot?start=a_github) |
+| AI-продукты и SaaS | Чаты, генерация, клиентские ассистенты |
+| Автоматизация бизнеса | Классификация обращений, извлечение данных, маршрутизация запросов |
+| Инструменты разработчика | SDK, coding-клиенты, сценарии с несколькими моделями |
 
-<a href="https://easyroute.space/en/docs"><img src="assets/quickstart.jpg" alt="Публичная страница документации EasyRoute"></a>
+Потоковые ответы, инструменты и структурированный вывод доступны для поддерживающих их моделей. Подробности в [каталоге](https://easyroute.space/en/models). Для строгой маршрутизации см. [выбор модели и правила резервных маршрутов](https://easyroute.space/en/docs/models).
 
-По вопросам интеграции: support@easyroute.space. Обработка данных и участие сторонних поставщиков описаны в [правилах сервиса](https://easyroute.space/en/docs/rules). EasyRoute — независимый шлюз, не официальный партнёр разработчиков исходных моделей.
+<a href="https://easyroute.space/en"><img src="assets/home.jpg" alt="Публичный интерфейс EasyRoute"></a>
+
+## Экосистема
+
+| Проект | Статус |
+| --- | --- |
+| [Models.dev](https://github.com/anomalyco/models.dev/pull/18239) | Изменение отправлено на проверку, пока не принято |
+| [Материалы разработчика](https://github.com/easyroute-ai/easyroute-ai) | Быстрый старт и документация API |
+
+## Ресурсы
+
+[Документация](https://easyroute.space/en/docs) · [Каталог моделей](https://easyroute.space/en/models) · [Цены](https://easyroute.space/en/pricing) · [Приложение Telegram](https://t.me/easyroute24Bot?start=a_github)
+
+<a href="https://easyroute.space/en/docs"><img src="assets/quickstart.jpg" alt="Документация API EasyRoute"></a>
+
+**Поддержка:** support@easyroute.space · [Правила и обработка данных](https://easyroute.space/en/docs/rules)
+
+EasyRoute — независимый шлюз, не официальный партнёр разработчиков исходных моделей.
