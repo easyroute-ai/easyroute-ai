@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://easyroute.space/go/github"><img src="assets/banner-en.png" alt="EasyRoute — One key — 50 models"></a>
-  <p><strong>AI API gateway for developers, products and automation.</strong></p>
+  <h1>EasyRoute</h1>
+  <p><strong>One key — 50 models</strong><br>AI API gateway for developers, products and automation.</p>
   <p><a href="https://easyroute.space/go/github"><strong>Get access →</strong></a> · <a href="https://easyroute.space/en/docs">Docs</a> · <a href="https://easyroute.space/en/models">Models</a> · <a href="README.ru.md">Русский</a></p>
 </div>
 
