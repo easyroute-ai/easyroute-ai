@@ -62,7 +62,8 @@ curl https://api.easyroute.space/v1/chat/completions \
 | Проект | Статус |
 | --- | --- |
 | [Models.dev](https://github.com/anomalyco/models.dev/pull/18239) | Изменение отправлено на проверку, пока не принято |
-| [Материалы разработчика](https://github.com/easyroute-ai/easyroute-ai) | Быстрый старт и документация API |
+| [Примеры Python и TypeScript](https://github.com/easyroute-ai/easyroute-examples) | Проверенные примеры подключения, MIT |
+| [Плагин Dify](https://github.com/easyroute-ai/easyroute-dify) | Исходники открыты, локальные тесты прошли, в Marketplace пока не отправлен |
 
 ## Ресурсы
 
