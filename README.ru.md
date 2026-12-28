@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://easyroute.space/go/github"><img src="assets/banner-ru.png" alt="EasyRoute — Один ключ — 50 моделей"></a>
-  <p><strong>AI API-шлюз для разработчиков, продуктов и автоматизации.</strong></p>
+  <h1>EasyRoute</h1>
+  <p><strong>Один ключ — 50 моделей</strong><br>AI API-шлюз для разработчиков, продуктов и автоматизации.</p>
   <p><a href="https://easyroute.space/go/github"><strong>Начать работу →</strong></a> · <a href="https://easyroute.space/en/docs">Документация</a> · <a href="https://easyroute.space/en/models">Модели</a> · <a href="README.md">English</a></p>
 </div>
 
