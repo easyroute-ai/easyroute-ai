@@ -62,7 +62,8 @@ The gateway supports streaming, tool calling and structured output where the sel
 | Project | Status |
 | --- | --- |
 | [Models.dev](https://github.com/anomalyco/models.dev/pull/18239) | Provider contribution open for review, not merged |
-| [Developer resources](https://github.com/easyroute-ai/easyroute-ai) | API quickstart and project documentation |
+| [Python & TypeScript examples](https://github.com/easyroute-ai/easyroute-examples) | Tested starter clients, MIT |
+| [Dify provider plugin](https://github.com/easyroute-ai/easyroute-dify) | Public source; local tests passed, Marketplace review not submitted |
 
 ## Resources
 
