@@ -72,6 +72,8 @@ The gateway supports streaming, tool calling and structured output where the sel
 | [LlamaIndex](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/llamaindex) | Local embedding and RAG mock tests passed; no live retrieval quality claim |
 | [Vercel AI SDK](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/vercel-ai-sdk) | 8 local SDK tests passed, including SSE; no live inference |
 | [OpenAI Agents SDK](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/openai-agents) | 6 local real-SDK mock tests passed; no live inference |
+| [PydanticAI](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/pydanticai) | 8 local SDK tests; typed product extraction, no live inference |
+| [Haystack](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/haystack) | 8 local SDK tests; release-note digest, no live inference |
 | [Dify provider plugin](https://github.com/easyroute-ai/easyroute-dify) | Public source; local tests passed; Marketplace not submitted |
 | [Botpress integration](https://github.com/easyroute-ai/easyroute-botpress) | Public source preview; build/SDK/mock tests; not deployed or listed on Hub |
 | [Make integration](https://github.com/easyroute-ai/easyroute-make) | Public source preview; 10 local tests; no Marketplace acceptance claimed |

@@ -72,6 +72,8 @@ curl https://api.easyroute.space/v1/chat/completions \
 | [LlamaIndex](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/llamaindex) | Локальные mock-тесты эмбеддингов и RAG; без оценки реального качества поиска |
 | [Vercel AI SDK](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/vercel-ai-sdk) | 8 локальных тестов SDK, включая SSE; без реальных запросов |
 | [OpenAI Agents SDK](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/openai-agents) | 6 локальных mock-тестов реального SDK; без генерации на API |
+| [PydanticAI](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/pydanticai) | 8 локальных тестов SDK; структурированное извлечение, без реальных запросов |
+| [Haystack](https://github.com/easyroute-ai/easyroute-examples/tree/main/examples/haystack) | 8 локальных тестов SDK; сводка изменений, без реальных запросов |
 | [Плагин Dify](https://github.com/easyroute-ai/easyroute-dify) | Исходники открыты; локальные тесты прошли; заявка в Marketplace не отправлена |
 | [Интеграция Botpress](https://github.com/easyroute-ai/easyroute-botpress) | Открытые исходники preview, сборка и SDK/mock-тесты; нет развёртывания или публикации в Hub |
 | [Интеграция Make](https://github.com/easyroute-ai/easyroute-make) | Открытые исходники preview, 10 локальных тестов; без заявления о публикации в Marketplace |
